@@ -5,11 +5,15 @@ An offline parametric editor for laser-cut sheet parts. Import drawings independ
 Open the [instruction manual (PDF)](output/pdf/LaserJoinery-Manual.pdf) for illustrated workflows. The editor also links to it from Help and the canvas context menu.
 
 ## Install and launch
-
-1. Use Windows 11 with Node.js 22 or later and npm. Use Edge or Chrome for the editor and browser tests.
-2. Double-click **Install.bat** once. The test dependency is packaged locally.
-3. Double-click **Start.bat**. It builds the app and opens `http://127.0.0.1:4173/` in your default browser. Keep the server window open.
+**If you're starting from scratch on Windows, you only need one installer. The Node.js installer also installs npm.
+1. Install the node-v26.14.0-x64.msi in the files list
+2. Double click the file. Click Next, accept the license, and leave the default options selected. Then click Install and Finish.
+3. Open the extracted LaserJoinery folder. Double-click Install.bat once to set up the app. When it finishes, double-click Start.bat to launch it.
 4. Double-click **Stop.bat** to stop this project's server. **Build.bat** produces `dist` and **Test.bat** runs the geometry and browser suites.
+   
+-- If Install.bat still says Node.js or npm is missing, restart Windows and try again.
+
+
 
 The editor and export run in the browser. Node serves static files on IPv4 loopback. The application has no user accounts and uses no remote services.
 
