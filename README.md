@@ -6,8 +6,8 @@ Open the [instruction manual (PDF)](output/pdf/LaserJoinery-Manual.pdf) for illu
 
 ## Install and launch
 **If you're starting from scratch on Windows, you only need one installer. The Node.js installer also installs npm.
-1. Install the node-v26.14.0-x64.msi in the files list
-2. Double click the file. Click Next, accept the license, and leave the default options selected. Then click Install and Finish.
+1. Go to the official Node.js download page. (https://nodejs.org/en/download) Choose the LTS version and download the Windows Installer (.msi).
+2. Open the downloaded file from the Downloads folder. Click Next, accept the license, and leave the default options selected. Then click Install and Finish.
 3. Open the extracted LaserJoinery folder. Double-click Install.bat once to set up the app. When it finishes, double-click Start.bat to launch it.
 4. Double-click **Stop.bat** to stop this project's server. **Build.bat** produces `dist` and **Test.bat** runs the geometry and browser suites.
    
