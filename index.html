@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LaserJoinery</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header>
+  <div class="brand"><span class="brandmark" aria-hidden="true">▱</span><span>LaserJoinery</span></div>
+  <div class="buttons"><button id="new">New</button><button id="open">Open</button><button id="save">Save project</button><button id="saveAs">Save as</button><button class="primary" id="import">Import SVG</button><button id="export">Export SVG</button></div>
+  <div class="buttons right"><button id="undo" title="Ctrl+Z">Undo</button><button id="redo" title="Ctrl+Y">Redo</button><button id="settings">Settings</button><button id="help">Help</button></div>
+</header>
+<nav aria-label="Workspace tools"><div id="modes" class="buttons"></div><div class="buttons right"><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="reset">1:1</button><button id="grid">Grid</button><button id="snap">Snap</button></div></nav>
+<main>
+  <aside id="inventory">
+    <h2>Project</h2><div id="projectName"></div>
+    <h2>Objects</h2><div id="tree"></div>
+    <h2>Joints</h2><div id="joints"></div>
+    <button id="materials">Material library</button><button id="coupon">Calibration coupons</button>
+  </aside>
+  <section id="workspace" aria-label="Drawing workspace">
+    <svg id="canvas" xmlns="http://www.w3.org/2000/svg" tabindex="0" aria-label="Part drawing canvas"></svg>
+    <div id="empty"><strong>Import drawings to begin</strong><p>Drop one or more SVG files here.</p><button class="primary" id="emptyImport">Choose SVG files</button></div>
+    <div id="context" hidden></div>
+  </section>
+  <aside id="inspector" aria-label="Properties"><h2>Properties</h2><div id="properties"></div></aside>
+</main>
+<footer><span id="status">Millimeters</span><span id="notice" role="status"></span></footer>
+<input type="file" id="svgFiles" accept=".svg,image/svg+xml" multiple hidden>
+<input type="file" id="projectFile" accept=".laserjoinery,application/json" hidden>
+<dialog id="modal"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="modalContent"></div></dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
